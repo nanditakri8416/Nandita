@@ -1,0 +1,630 @@
+body {
+    margin: 0px;
+    background-color: #101522;
+    color: #f0fffe
+}
+
+header {
+    padding: 0px 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #101522;
+    position: sticky;
+    top: 0;
+    border: 2px solid #1b2638;
+
+}
+
+h1 {
+    background-color: #101522;
+    color: #00e5ff;
+
+}
+
+.nav {
+    display: flex;
+    background-color: #101522;
+    font-weight: bolder;
+
+}
+
+.nav a:active {
+    color: #00e5ff;
+
+}
+
+.nav a:hover {
+    color: #00e5ff;
+}
+
+#home,
+#about,
+#education,
+#project,
+#skills,
+#certificates,
+#contact {
+    padding-top: 150px;
+    padding-bottom: 100px;
+    justify-content: center;
+    color: #00e5ff
+}
+
+#home{
+    padding-top: 50px;
+    scroll-margin-top:90px;
+}
+
+.centre-allig {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 200px;
+}
+
+.upper {
+    color: white;
+    margin-right: 20px;
+    text-decoration: none;
+    align-items: center;
+
+}
+
+h2 {
+    font-weight: bolder;
+    font-size: 35px;
+}
+
+p {
+    font-size: larger;
+    color: #fff
+}
+
+.image {
+    margin: 0 auto;
+    width: min(850px,100%);
+    text-align: left;
+    padding-top: -150px;
+}
+
+.image h2 {
+    max-width: 850px;
+    margin-left: 195px;
+    margin-top: -50px;
+    text-align: left;
+}
+
+.para {
+
+    color: #fff;
+    margin: 0 auto 24px;
+   text-align: left;
+    margin-left: 195px;
+}
+
+.view,
+.second {
+    color: #101522;
+    background-color: #00e5ff;
+    margin-left: 197px;
+    margin-right: -160px;
+    border-radius: 5px;
+    padding: 10px 20px;
+    text-decoration: none;
+    border: none;
+}
+
+.view a {
+    text-decoration: none;
+    color: #101522;
+}
+
+.second a {
+    text-decoration: none;
+    color: #00e5ff;
+
+}
+
+.second {
+    background-color: transparent;
+    border: 2.5px solid #00e5ff;
+}
+
+.view:hover,
+.second:hover,
+.third:hover {
+    background-color: #4c5ff7;
+    border: none;
+    text-decoration: none;
+    color: white;
+}
+
+.view:hover a,
+.second:hover a {
+    color: white;
+}
+
+.aboutt {
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding-top: 10px;
+    margin-left: 450px;
+    margin-right: 450px;
+}
+
+.education-card {
+    background-color: #172638;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 5px;
+    border-radius: 10px;
+    padding: 30px 40px;
+    transition: 0.3s;
+}
+
+.project-container,
+.achievements-container {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 35px;
+    align-items: stretch;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+.project-card {
+    width: 280px;
+    background-color: #172638;
+    align-items: center;
+    text-align: center;
+    justify-content: space-between;
+    border: none;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    border-radius: 10px;
+    padding: 20px;
+    transition: 0.3s;
+}
+
+.project-container p {
+    margin-top: -10px;
+}
+
+.third {
+    color: #101522;
+    background-color: #00e5ff;
+    margin-left: 0px;
+    margin-right: 0px;
+    gap: 5px;
+    border-radius: 5px;
+    padding: 10px 20px;
+    text-decoration: none;
+    align-items: center;
+    justify-content: center;
+    border: none;
+}
+
+.achieve {
+    background-color: #172638;
+    color: #fff;
+    width: 250px;
+    margin: 0;
+    padding: 10px 20px;
+    border-radius: 10px;
+    text-align: center;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+    overflow: hidden;
+
+}
+
+.pic,
+.pic2 {
+    margin-top: 5px;
+    border-radius: 10px;
+    width: 250px;
+    height: 170px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    border-radius: 10px;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.pic {
+    background-image: url(internship_certificate.jpeg);
+}
+
+.pic2 {
+    background-image: url(Libre_certificate.jpeg);
+}
+
+.skills {
+    background-color: #172638;
+    color: #fff;
+    width: 190px;
+    margin: 0;
+    padding: 10px 20px;
+    border-radius: 10px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+
+}
+
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 700px;
+    margin: auto;
+}
+
+.skills h3,
+.project-card h3,
+.education-card h3,
+.achieve {
+    color: #7dd3fc
+}
+
+.skills:hover,
+.project-card:hover,
+.education-card:hover,
+.achieve:hover ,.contact:hover{
+    border: 2px solid #00e5ff;
+    box-shadow: 0px 3px 7px #00e5ff;
+}
+
+.contact {
+    background-color: #172638;
+    width: 500px;
+    border-radius: 10px;
+    justify-content: center;
+    padding: 20px;
+}
+
+
+button {
+    color: black;
+    background-color: #00e5ff;
+    border-radius: 5px;
+}
+
+button:hover {
+    color: #fff;
+    background-color: #4c5ff7;
+    border-radius: 5px;
+}
+
+.links:hover {
+    box-shadow: 0px 3px 7px #00e5ff;
+    border-radius: 5px;
+}
+
+footer {
+    border: 2px solid #1b2638;
+    font-size: large;
+    color: #a7c4c1;
+}
+
+.social {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    gap: 20px;
+}
+
+
+
+
+
+
+/* Phone layout only */
+
+@media (max-width: 600px) {
+    body{
+        overflow-x: hidden;
+        overflow-y: visible;
+    }
+    header {
+        position: fixed;
+        top: 0;
+       width: 100%;
+        flex-direction: column;
+        align-items: center;
+        
+        padding: 10px 12px;
+      
+    }
+.centre-allig{
+    padding-top: 120px;
+}
+    
+    header h1 {
+        width: 100%;
+        margin: 0 0 12px;
+        text-align: center;
+        font-size: 26px;
+    }
+
+    .container,
+    .nav {
+        width: 100%;
+    }
+
+    .nav {
+        justify-content: flex-start;
+        overflow-x: auto;
+        scrollbar-width: none;
+    }
+
+    .nav::-webkit-scrollbar {
+        display: none;
+    }
+
+    .navv {
+        display: flex;
+        flex: 0 0 max-content;
+        gap: 12px;
+    }
+
+    .upper {
+        flex: 0 0 auto;
+        margin-right: 0;
+        padding: 8px 2px;
+        font-size: 13px;
+        white-space: nowrap;
+    }
+
+    .centre-allig {
+        padding-bottom: 60px;
+    }
+
+    #home,
+    #about,
+    #education,
+    #project,
+    #skills,
+    #certificates,
+    #contact {
+        width: 100%;
+        padding: 55px 18px;
+        box-sizing: border-box;
+        text-align: center;
+        scroll-margin-top: 75px;
+    }
+
+    #home {
+        min-height: 0;
+        padding-top: 38px !important;
+        padding: 24px 16px 28px;
+        scroll-margin-top: 110px !important;
+    }
+
+    #home .image {
+        width: 100%;
+        max-width: 100%;
+        margin: 0 auto;
+        padding-top: 0;
+        text-align: center;
+    }
+
+    #home .image > p:first-child {
+         max-width: 100%;
+        margin: 0 0 8px;
+        font-size: clamp(22px, 7vw, 34px) !important;
+        line-height: 1.15;
+        white-space: nowrap;
+        text-align: center !important;
+    }
+
+    #home .image h2 {
+        max-width: none;
+        margin: 0 0 12px;
+        font-size: 19px;
+        text-align: center;
+    }
+
+    #home .para,
+#about p {
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto 18px;
+  font-size: clamp(14px, 3.8vw, 18px);
+  line-height: 1.5;
+  text-align: center;
+  overflow-wrap:anywhere;
+  text-wrap: balance;
+}
+
+    #home .view {
+        display: inline-block;
+        margin: 5px;
+        padding: 10px 16px;
+    }
+
+    .aboutt {
+        margin: 0 auto;
+        padding-top: 0;
+        text-align: center;
+    }
+
+ .education-card {
+  width: 100%;
+  max-width: 360px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+.contact {
+  width: calc(100% - 24px);
+  max-width: 420px;
+  margin: 0 auto;
+  padding: 20px;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+.skills-container {
+  width: 100%;
+  max-width: 360px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.skills {
+  width: 100%;
+  height: 130px;
+  min-width: 0;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.skills h3,
+.skills p {
+  max-width: 100%;
+  margin: 6px 0;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.skills p {
+  font-size: clamp(10px, 2.8vw, 12px);
+}
+    .project-container,
+    .achievements-container {
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .project-card,
+    .achieve {
+        width: 100%;
+        max-width: 360px;
+        box-sizing: border-box;
+    }
+
+    .contact input,
+    .contact textarea {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    .social {
+        flex-wrap: wrap;
+    }
+html,
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+.nav {
+  max-width: 100%;
+  overflow-x: auto; 
+}
+
+#education,
+#skills,
+#project,
+#certificates,
+#contact {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+.education-card {
+  width: calc(100% - 24px);
+  max-width: 320px;
+  margin-left: auto;
+  margin-right: auto;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.skills-container {
+  margin-left: auto;
+  margin-right: auto;
+  overflow: hidden;
+}
+
+.project-container,
+.achievements-container {
+  width: 100%;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.project-card,
+.achieve {
+  width: calc(100% - 24px);
+  max-width: 320px;
+  margin-left: auto;
+  margin-right: auto;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.achieve img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  margin: 12px auto 0;
+  object-fit: contain;
+}
+
+.contact {
+  margin-left: auto;
+  margin-right: auto;
+  overflow-x: hidden;
+}
+
+}
+@media (max-width: 600px) {
+    header .nav {
+        overflow-x: auto !important;
+        overflow-y: hidden;
+        width: 100%;
+        padding-right: 15px;
+        box-sizing: border-box;
+    }
+
+    header .navv {
+        display: flex;
+        flex: 0 0 max-content;
+        width: max-content;
+        min-width: max-content;
+        padding-right: 25px;
+        box-sizing: content-box;
+        gap: 12px;
+    }
+
+    header .navv a {
+        flex: 0 0 auto;
+        white-space: nowrap;
+    }
+}
