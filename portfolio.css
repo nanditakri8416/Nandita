@@ -602,9 +602,6 @@ body {
   margin-right: auto;
   overflow-x: hidden;
 }
-
-}
-@media (max-width: 600px) {
     header .nav {
         overflow-x: auto !important;
         overflow-y: hidden;
